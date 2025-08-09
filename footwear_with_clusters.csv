@@ -1,0 +1,722 @@
+brand,gender_category,category,price,discount,rating,sales_count,country,water_resistant,gender,total_sales_amount,price_num,price_band,cluster
+Bata,female,sandal,429.0,39.0,4.0,500,India,NO,female,214500.0,429.0,Low (<500),3
+SPARX,male,sandal,629.0,37.0,4.0,800,India,NO,male,503200.0,629.0,Mid (500–1000),3
+XE Looks,female,heel,699.0,72.0,4.0,50,India,NO,female,34950.0,699.0,Mid (500–1000),0
+Centrino,male,flip-flop,769.0,67.0,3.6,0,India,NO,male,0.0,769.0,Mid (500–1000),0
+Sparx,male,slipper,279.0,20.0,4.1,1,India,NO,male,279.0,279.0,Low (<500),1
+Bata,female,sandal,932.0,28.0,4.1,50,India,NO,female,46600.0,932.0,Mid (500–1000),1
+Bata,male,sandal,879.0,45.0,3.6,200,India,NO,male,175800.0,879.0,Mid (500–1000),1
+Shoetopia,female,shoe,424.0,79.0,3.9,50,India,NO,female,21200.0,424.0,Low (<500),0
+KazarMax,male,sandal,899.0,55.0,3.6,100,India,NO,male,89900.0,899.0,Mid (500–1000),0
+Bata,female,sandal,429.0,39.0,3.9,50,India,NO,female,21450.0,429.0,Low (<500),1
+HEALTH,female,sandal,895.0,31.0,3.8,0,India,NO,female,0.0,895.0,Mid (500–1000),1
+Shoetopia,female,shoe,426.0,79.0,3.6,50,India,NO,female,21300.0,426.0,Low (<500),0
+Bata,female,sandal,429.0,39.0,4.1,50,India,NO,female,21450.0,429.0,Low (<500),1
+SilverArrow,female,heel,589.0,63.0,4.4,0,India,NO,female,0.0,589.0,Mid (500–1000),0
+Shoetopia,female,shoe,499.0,50.0,3.8,0,India,NO,female,0.0,499.0,Low (<500),0
+Bata,female,heel,739.0,38.0,4.0,50,India,NO,female,36950.0,739.0,Mid (500–1000),1
+Hush Puppies,female,slipper,2138.0,39.0,4.3,0,India,NO,female,0.0,2138.0,High (>1000),1
+Bata,female,sandal,540.0,10.0,3.9,100,India,NO,female,54000.0,540.0,Mid (500–1000),1
+Bata,female,heel,829.0,36.0,3.9,50,India,NO,female,41450.0,829.0,Mid (500–1000),1
+Bata,female,sandal,680.0,32.0,4.0,50,India,NO,female,34000.0,680.0,Mid (500–1000),1
+Shoetopia,female,shoe,499.0,75.0,3.6,0,India,NO,female,0.0,499.0,Low (<500),0
+Mochi,female,heel,760.0,55.0,3.6,0,India,NO,female,0.0,760.0,Mid (500–1000),0
+LUVFEET,female,sandal,664.0,34.0,4.1,0,India,NO,female,0.0,664.0,Mid (500–1000),1
+Shoetopia,female,shoe,659.0,67.0,4.2,50,India,NO,female,32950.0,659.0,Mid (500–1000),0
+Doctor Extra Soft,female,shoe,698.0,65.0,4.8,0,India,NO,female,0.0,698.0,Mid (500–1000),0
+Bacca Bucci,male,sneaker,1499.0,57.0,4.1,50,India,NO,male,74950.0,1499.0,High (>1000),0
+Shoetopia,female,shoe,599.0,40.0,3.9,50,India,NO,female,29950.0,599.0,Mid (500–1000),1
+Doctor Extra Soft,female,slipper,398.0,60.0,3.9,200,India,NO,female,79600.0,398.0,Low (<500),0
+FLITE,male,slipper,325.0,36.0,3.9,100,India,NO,male,32500.0,325.0,Low (<500),1
+Hush Puppies,male,sandal,1447.0,42.0,4.0,50,India,NO,male,72350.0,1447.0,High (>1000),1
+Doctor Extra Soft,male,slipper,694.0,61.0,4.0,200,India,NO,male,138800.0,694.0,Mid (500–1000),0
+Bata,female,sandal,791.0,34.0,3.9,50,India,NO,female,39550.0,791.0,Mid (500–1000),1
+Crocs,unisex,sandal,2239.0,20.0,3.6,0,China,NO,unisex,0.0,2239.0,High (>1000),1
+Hush Puppies,female,slipper,1449.0,42.0,4.3,0,India,NO,female,0.0,1449.0,High (>1000),0
+Bata,female,sandal,624.0,52.0,4.2,100,India,NO,female,62400.0,624.0,Mid (500–1000),0
+HEALTH,female,slipper,599.0,40.0,3.8,50,India,NO,female,29950.0,599.0,Mid (500–1000),1
+Bata,female,slipper,449.0,25.0,4.3,50,India,NO,female,22450.0,449.0,Low (<500),1
+XE Looks,female,slipper,929.0,47.0,4.1,0,India,NO,female,0.0,929.0,Mid (500–1000),0
+Marc,female,sandal,897.0,55.0,4.2,0,India,NO,female,0.0,897.0,Mid (500–1000),0
+Shoetopia,female,shoe,399.0,60.0,3.6,0,India,NO,female,0.0,399.0,Low (<500),0
+Mochi,female,sandal,894.0,40.0,3.9,50,India,NO,female,44700.0,894.0,Mid (500–1000),1
+Bata,female,sandal,1104.0,15.0,3.7,0,India,NO,female,0.0,1104.0,High (>1000),1
+Bata,female,slipper,478.0,32.0,3.9,50,India,NO,female,23900.0,478.0,Low (<500),1
+Ortho,female,slipper,285.0,43.0,3.9,0,India,NO,female,0.0,285.0,Low (<500),0
+Bata,female,sandal,572.0,28.0,3.8,0,India,NO,female,0.0,572.0,Mid (500–1000),1
+Neeman,male,slipper,479.0,31.0,4.0,100,India,NO,male,47900.0,479.0,Low (<500),1
+Doctor Extra Soft,female,slipper,598.0,67.0,4.0,50,India,YES,female,29900.0,598.0,Mid (500–1000),0
+Mochi,female,sandal,745.0,50.0,4.0,0,India,NO,female,0.0,745.0,Mid (500–1000),0
+CASSIEY,female,slipper,399.0,20.0,3.8,0,India,NO,female,0.0,399.0,Low (<500),1
+Mochi,female,heel,1194.0,40.0,3.9,0,India,NO,female,0.0,1194.0,High (>1000),1
+Mochi,female,heel,1094.0,45.0,4.1,0,India,NO,female,0.0,1094.0,High (>1000),0
+Bata,male,sandal,500.0,28.0,3.8,50,India,NO,male,25000.0,500.0,Low (<500),1
+Metro,female,heel,1035.0,48.0,3.9,50,India,NO,female,51750.0,1035.0,High (>1000),0
+Bata,female,slipper,1418.0,17.0,4.0,0,India,NO,female,0.0,1418.0,High (>1000),1
+Bata,female,slipper,422.0,23.0,4.1,0,India,NO,female,0.0,422.0,Low (<500),1
+Bata,female,slipper,389.0,22.0,4.0,100,India,NO,female,38900.0,389.0,Low (<500),1
+Shoetopia,female,shoe,499.0,75.0,4.6,0,India,NO,female,0.0,499.0,Low (<500),0
+Crocs,unisex,sandal,1369.0,45.0,4.3,0,India,NO,unisex,0.0,1369.0,High (>1000),0
+Crocs,female,sandal,1589.0,47.0,4.0,0,Vietnam,NO,female,0.0,1589.0,High (>1000),0
+Bata,female,slipper,524.0,30.0,4.1,0,India,NO,female,0.0,524.0,Mid (500–1000),1
+Doctor Extra Soft,female,sandal,798.0,71.0,4.6,0,India,YES,female,0.0,798.0,Mid (500–1000),0
+Centrino,male,sandal,719.0,71.0,3.5,0,India,NO,male,0.0,719.0,Mid (500–1000),0
+FAUSTO,female,sandal,719.0,64.0,4.2,0,India,NO,female,0.0,719.0,Mid (500–1000),0
+Bata,female,shoe,679.0,15.0,4.1,50,India,NO,female,33950.0,679.0,Mid (500–1000),1
+Doctor Extra Soft,female,shoe,748.0,25.0,4.1,100,India,NO,female,74800.0,748.0,Mid (500–1000),1
+Doctor Extra Soft,female,flip-flop,398.0,60.0,4.1,0,India,NO,female,0.0,398.0,Low (<500),0
+Doctor Extra Soft,female,sandal,598.0,67.0,4.6,0,India,NO,female,0.0,598.0,Mid (500–1000),0
+Bata,female,slipper,357.0,28.0,3.9,0,India,NO,female,0.0,357.0,Low (<500),1
+HEALTH,female,slipper,699.0,30.0,4.0,50,India,NO,female,34950.0,699.0,Mid (500–1000),1
+Doctor Extra Soft,female,shoe,898.0,10.0,4.0,200,India,NO,female,179600.0,898.0,Mid (500–1000),1
+SVAAR,female,flip-flop,499.0,62.0,3.4,0,India,NO,female,0.0,499.0,Low (<500),0
+BATA,female,slipper,785.0,29.0,3.9,0,India,NO,female,0.0,785.0,Mid (500–1000),1
+TRASE,female,sandal,748.0,58.0,4.3,0,India,NO,female,0.0,748.0,Mid (500–1000),0
+Centrino,female,slipper,789.0,68.0,3.6,50,India,NO,female,39450.0,789.0,Mid (500–1000),0
+Dr.Ortho,female,slipper,371.0,25.0,4.0,100,India,NO,female,37100.0,371.0,Low (<500),1
+Ortho,female,slipper,369.0,47.0,3.9,0,India,NO,female,0.0,369.0,Low (<500),0
+TRASE,female,flip-flop,679.0,51.0,4.0,0,India,NO,female,0.0,679.0,Mid (500–1000),0
+FAUSTO,female,heel,949.0,68.0,4.2,0,India,NO,female,0.0,949.0,Mid (500–1000),0
+Bata,female,slipper,764.0,55.0,4.0,0,India,NO,female,0.0,764.0,Mid (500–1000),0
+Bata,male,slipper,618.0,38.0,3.9,50,India,NO,male,30900.0,618.0,Mid (500–1000),1
+XE Looks,female,heel,699.0,53.0,3.9,0,India,NO,female,0.0,699.0,Mid (500–1000),0
+Crocs,unisex,sandal,1039.0,58.0,3.9,0,Vietnam,NO,unisex,0.0,1039.0,High (>1000),0
+Carlton London,female,slipper,674.0,55.0,4.0,0,India,NO,female,0.0,674.0,Mid (500–1000),0
+Metro,female,sandal,1055.0,47.0,3.8,0,India,NO,female,0.0,1055.0,High (>1000),0
+XE Looks,female,slipper,929.0,63.0,4.8,0,India,NO,female,0.0,929.0,Mid (500–1000),0
+SCHOLL,female,slipper,1699.0,23.0,4.1,0,India,NO,female,0.0,1699.0,High (>1000),1
+Centrino,female,slipper,789.0,68.0,3.7,0,India,NO,female,0.0,789.0,Mid (500–1000),0
+Mochi,female,sandal,745.0,50.0,3.8,0,India,NO,female,0.0,745.0,Mid (500–1000),0
+Mochi,female,sandal,670.0,55.0,4.0,0,India,NO,female,0.0,670.0,Mid (500–1000),0
+DRUNKEN,female,slipper,399.0,33.0,3.8,100,China,NO,female,39900.0,399.0,Low (<500),1
+ORTHO JOY,female,slipper,764.0,69.0,3.9,0,India,NO,female,0.0,764.0,Mid (500–1000),0
+Mochi,female,sandal,760.0,49.0,3.8,0,India,NO,female,0.0,760.0,Mid (500–1000),0
+Metro,female,heel,1194.0,48.0,4.0,0,India,NO,female,0.0,1194.0,High (>1000),0
+Mochi,female,sandal,796.0,60.0,4.0,0,India,NO,female,0.0,796.0,Mid (500–1000),0
+Scholl,female,sandal,1359.0,41.0,3.7,0,India,NO,female,0.0,1359.0,High (>1000),1
+Mochi,female,heel,1320.0,47.0,3.8,0,India,NO,female,0.0,1320.0,High (>1000),0
+XE Looks,female,heel,699.0,53.0,4.4,0,India,NO,female,0.0,699.0,Mid (500–1000),0
+Woodland,male,slipper,1726.0,33.0,4.0,0,India,NO,male,0.0,1726.0,High (>1000),1
+Mochi,female,sandal,645.0,50.0,3.9,0,India,NO,female,0.0,645.0,Mid (500–1000),0
+Mochi,female,sandal,1134.0,43.0,4.0,0,India,NO,female,0.0,1134.0,High (>1000),0
+Mochi,female,slipper,930.0,45.0,4.0,0,India,NO,female,0.0,930.0,Mid (500–1000),0
+Mochi,female,shoe,1094.0,45.0,3.6,0,India,NO,female,0.0,1094.0,High (>1000),1
+Metro,female,sandal,715.0,52.0,4.0,0,India,NO,female,0.0,715.0,Mid (500–1000),0
+TRASE,female,slipper,679.0,51.0,3.9,0,India,NO,female,0.0,679.0,Mid (500–1000),0
+Shoetopia,female,shoe,599.0,70.0,3.0,0,India,NO,female,0.0,599.0,Mid (500–1000),0
+Bata,female,slipper,713.0,29.0,4.2,0,India,NO,female,0.0,713.0,Mid (500–1000),1
+Bata,female,shoe,509.0,15.0,3.9,50,India,NO,female,25450.0,509.0,Mid (500–1000),1
+Doctor Extra Soft,male,slipper,499.0,38.0,4.0,100,India,NO,male,49900.0,499.0,Low (<500),1
+Shoetopia,female,shoe,499.0,75.0,3.7,0,India,NO,female,0.0,499.0,Low (<500),0
+SPARX,male,sandal,713.0,35.0,4.0,200,India,NO,male,142600.0,713.0,Mid (500–1000),1
+ASIAN,female,shoe,699.0,30.0,3.7,0,India,NO,female,0.0,699.0,Mid (500–1000),1
+TRASE,female,sandal,779.0,51.0,3.8,0,India,NO,female,0.0,779.0,Mid (500–1000),0
+Shoetopia,female,shoe,570.0,71.0,3.9,0,India,NO,female,0.0,570.0,Mid (500–1000),0
+adidas,female,slipper,1007.0,50.0,3.9,0,India,NO,female,0.0,1007.0,High (>1000),0
+SVAAR,male,shoe,499.0,67.0,4.0,50,India,NO,male,24950.0,499.0,Low (<500),0
+Shoetopia,female,shoe,599.0,70.0,3.6,0,India,NO,female,0.0,599.0,Mid (500–1000),0
+TRASE,female,sandal,629.0,55.0,3.9,0,India,YES,female,0.0,629.0,Mid (500–1000),0
+Doctor Extra Soft,female,heel,664.0,34.0,3.8,0,India,NO,female,0.0,664.0,Mid (500–1000),1
+HEALTH,female,sandal,599.0,40.0,3.8,0,India,NO,female,0.0,599.0,Mid (500–1000),1
+Doctor Extra Soft,female,sandal,598.0,82.0,4.2,0,India,NO,female,0.0,598.0,Mid (500–1000),0
+Mochi,female,slipper,975.0,51.0,4.0,0,India,NO,female,0.0,975.0,Mid (500–1000),0
+Van Heausen,female,sandal,456.0,75.0,3.9,0,China,NO,female,0.0,456.0,Low (<500),0
+Mochi,female,shoe,1259.0,45.0,4.2,0,India,NO,female,0.0,1259.0,High (>1000),0
+LOVEHUSH,female,slipper,358.0,64.0,4.3,0,India,NO,female,0.0,358.0,Low (<500),0
+GLAMSTREET,female,sandal,1290.0,63.0,3.6,0,India,NO,female,0.0,1290.0,High (>1000),0
+SPARX,male,sandal,629.0,29.0,4.0,100,India,NO,male,62900.0,629.0,Mid (500–1000),1
+Hygear,male,slipper,395.0,56.0,3.6,0,India,NO,male,0.0,395.0,Low (<500),0
+TRASE,female,slipper,679.0,55.0,3.8,0,India,NO,female,0.0,679.0,Mid (500–1000),0
+CANVI,female,sandal,699.0,53.0,4.0,0,India,NO,female,0.0,699.0,Mid (500–1000),0
+AADI,male,slipper,619.0,69.0,1.7,0,India,NO,male,0.0,619.0,Mid (500–1000),0
+DFR,female,heel,389.0,61.0,4.0,0,India,NO,female,0.0,389.0,Low (<500),0
+Woodland,male,sneaker,2838.0,43.0,3.6,0,India,NO,male,0.0,2838.0,High (>1000),1
+Woodland,male,boot,2118.0,29.0,2.5,0,India,NO,male,0.0,2118.0,High (>1000),1
+Doctor Extra Soft,female,sandal,799.0,56.0,4.6,0,India,YES,female,0.0,799.0,Mid (500–1000),0
+Sandak,female,slipper,524.0,25.0,4.1,0,India,NO,female,0.0,524.0,Mid (500–1000),1
+Yellow,female,shoe,548.0,70.0,3.6,0,China,NO,female,0.0,548.0,Mid (500–1000),0
+Shoetopia,female,shoe,499.0,75.0,2.4,0,India,NO,female,0.0,499.0,Low (<500),0
+Columbia,male,sandal,3499.0,22.0,4.4,0,Vietnam,NO,male,0.0,3499.0,High (>1000),2
+Puma,male,sneaker,2214.0,45.0,4.0,0,India,NO,male,0.0,2214.0,High (>1000),0
+AADI,male,slipper,431.0,78.0,3.1,0,India,NO,male,0.0,431.0,Low (<500),0
+DFR,female,slipper,489.0,51.0,3.4,0,India,NO,female,0.0,489.0,Low (<500),0
+Doctor Extra Soft,female,slipper,379.0,62.0,4.8,0,India,NO,female,0.0,379.0,Low (<500),0
+Woodland,male,sneaker,3414.0,21.0,4.2,0,India,NO,male,0.0,3414.0,High (>1000),2
+FAUSTO,female,heel,1619.0,60.0,3.9,0,India,NO,female,0.0,1619.0,High (>1000),0
+Liberty,male,shoe,2349.0,29.0,3.6,0,India,NO,male,0.0,2349.0,High (>1000),1
+ABROS,male,shoe,989.0,45.0,3.7,0,India,NO,male,0.0,989.0,Mid (500–1000),0
+ASIAN,male,shoe,797.0,20.0,3.4,0,India,NO,male,0.0,797.0,Mid (500–1000),1
+Woodland,male,flip-flop,510.0,27.0,3.7,0,India,NO,male,0.0,510.0,Mid (500–1000),1
+Puma,unisex,sneaker,4379.0,37.0,4.0,0,Vietnam,NO,unisex,0.0,4379.0,High (>1000),2
+Puma,male,shoe,2199.0,45.0,3.4,0,India,NO,male,0.0,2199.0,High (>1000),1
+Puma,unisex,sneaker,2184.0,45.0,3.9,0,China,NO,unisex,0.0,2184.0,High (>1000),0
+Puma,unisex,sneaker,2449.0,30.0,4.1,0,India,NO,unisex,0.0,2449.0,High (>1000),1
+Bata,male,sneaker,494.0,67.0,4.2,0,India,NO,male,0.0,494.0,Low (<500),0
+Hygear,male,slipper,398.0,60.0,3.8,50,India,NO,male,19900.0,398.0,Low (<500),0
+GLAMSTREET,female,sandal,1290.0,63.0,3.4,0,India,NO,female,0.0,1290.0,High (>1000),0
+DFR,female,slipper,529.0,47.0,3.2,0,India,NO,female,0.0,529.0,Mid (500–1000),1
+Doctor Extra Soft,female,sandal,598.0,80.0,5.0,0,India,NO,female,0.0,598.0,Mid (500–1000),0
+Doctor Extra Soft,female,sandal,798.0,71.0,4.6,0,India,NO,female,0.0,798.0,Mid (500–1000),0
+Doctor Extra Soft,female,sandal,598.0,82.0,4.2,0,India,YES,female,0.0,598.0,Mid (500–1000),0
+DRUNKEN,female,slipper,649.0,59.0,3.9,0,China,NO,female,0.0,649.0,Mid (500–1000),0
+XE Looks,female,slipper,739.0,51.0,3.5,0,India,NO,female,0.0,739.0,Mid (500–1000),0
+Puma,male,sneaker,4809.0,31.0,4.0,0,China,NO,male,0.0,4809.0,High (>1000),2
+Leepeeter,male,shoe,524.0,48.0,2.0,0,India,NO,male,0.0,524.0,Mid (500–1000),1
+ARAMISH,male,shoe,1789.0,47.0,3.7,0,India,NO,male,0.0,1789.0,High (>1000),0
+Skechers,male,sneaker,4899.0,30.0,4.6,0,Vietnam,NO,male,0.0,4899.0,High (>1000),2
+Woodland,male,sneaker,2077.0,48.0,3.8,0,India,NO,male,0.0,2077.0,High (>1000),0
+FEROC,male,shoe,999.0,50.0,3.5,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+TrueYarn,male,slipper,1299.0,63.0,4.0,0,India,NO,male,0.0,1299.0,High (>1000),0
+Skechers,male,shoe,5399.0,40.0,4.1,0,Vietnam,NO,male,0.0,5399.0,High (>1000),2
+Metro,male,loafer,2094.0,40.0,3.4,0,India,NO,male,0.0,2094.0,High (>1000),1
+Power,male,shoe,1779.0,11.0,3.6,0,India,NO,male,0.0,1779.0,High (>1000),1
+Marc,female,heel,898.0,64.0,4.0,50,India,NO,female,44900.0,898.0,Mid (500–1000),0
+Woodland,male,shoe,2119.0,36.0,3.0,0,India,NO,male,0.0,2119.0,High (>1000),1
+Rising,male,shoe,729.0,54.0,3.3,0,India,YES,male,0.0,729.0,Mid (500–1000),0
+ASICS,unisex,shoe,6549.0,40.0,4.4,0,Vietnam,NO,unisex,0.0,6549.0,High (>1000),2
+Skechers,male,sneaker,2699.0,55.0,3.8,0,Vietnam,NO,male,0.0,2699.0,High (>1000),0
+Skechers,male,shoe,2699.0,55.0,4.1,0,Vietnam,NO,male,0.0,2699.0,High (>1000),0
+Campus,male,shoe,1329.0,30.0,3.7,0,India,NO,male,0.0,1329.0,High (>1000),1
+FAUSTO,male,shoe,1359.0,63.0,4.0,0,India,NO,male,0.0,1359.0,High (>1000),0
+SHOERELLA,unisex,shoe,680.0,43.0,1.4,0,India,YES,unisex,0.0,680.0,Mid (500–1000),1
+HITZ,male,slipper,2050.0,54.0,3.4,0,India,NO,male,0.0,2050.0,High (>1000),0
+TrueYarn,male,sandal,1499.0,57.0,3.9,0,India,NO,male,0.0,1499.0,High (>1000),0
+Skechers,female,sneaker,2716.0,46.0,4.6,0,China,NO,female,0.0,2716.0,High (>1000),0
+Hush Puppies,male,slipper,1924.0,45.0,3.8,0,India,NO,male,0.0,1924.0,High (>1000),0
+Puma,male,slipper,1192.0,40.0,3.6,0,India,NO,male,0.0,1192.0,High (>1000),1
+Puma,unisex,sneaker,1749.0,65.0,3.6,0,Vietnam,NO,unisex,0.0,1749.0,High (>1000),0
+FAUSTO,male,loafer,1529.0,62.0,3.4,0,India,NO,male,0.0,1529.0,High (>1000),0
+HEALTH,female,sandal,895.0,31.0,3.8,50,India,NO,female,44750.0,895.0,Mid (500–1000),1
+Doctor Extra Soft,female,sandal,598.0,80.0,5.0,0,India,YES,female,0.0,598.0,Mid (500–1000),0
+Doctor Extra Soft,female,sandal,598.0,79.0,4.2,0,India,YES,female,0.0,598.0,Mid (500–1000),0
+Doctor Extra Soft,female,sandal,799.0,56.0,4.6,0,India,NO,female,0.0,799.0,Mid (500–1000),0
+Doctor Extra Soft,female,sandal,798.0,71.0,4.6,50,India,YES,female,39900.0,798.0,Mid (500–1000),0
+FAUSTO,female,heel,1899.0,62.0,4.2,0,India,NO,female,0.0,1899.0,High (>1000),0
+Woodland,male,loafer,2486.0,38.0,3.6,0,India,NO,male,0.0,2486.0,High (>1000),1
+Kids,male,sneaker,399.0,60.0,3.5,0,India,NO,male,0.0,399.0,Low (<500),0
+Auserio,male,shoe,1999.0,56.0,4.1,0,India,NO,male,0.0,1999.0,High (>1000),0
+Centrino,male,loafer,559.0,71.0,3.2,0,India,NO,male,0.0,559.0,Mid (500–1000),0
+Puma,unisex,sneaker,3120.0,61.0,3.6,0,Vietnam,NO,unisex,0.0,3120.0,High (>1000),0
+Puma,unisex,slipper,434.0,46.0,3.8,0,India,NO,unisex,0.0,434.0,Low (<500),0
+Woodland,male,sneaker,2517.0,40.0,3.9,0,India,NO,male,0.0,2517.0,High (>1000),1
+AADI,male,shoe,452.0,55.0,3.6,0,India,NO,male,0.0,452.0,Low (<500),0
+Puma,unisex,sneaker,1748.0,38.0,4.3,0,China,NO,unisex,0.0,1748.0,High (>1000),1
+Puma,unisex,sneaker,1804.0,40.0,4.4,0,China,NO,unisex,0.0,1804.0,High (>1000),1
+Puma,unisex,sneaker,4159.0,48.0,4.1,0,Vietnam,NO,unisex,0.0,4159.0,High (>1000),2
+Puma,unisex,sneaker,4900.0,51.0,3.9,0,India,NO,unisex,0.0,4900.0,High (>1000),2
+TRASE,female,heel,879.0,67.0,5.0,0,India,NO,female,0.0,879.0,Mid (500–1000),0
+crocs,male,sandal,1409.0,44.0,4.2,0,Vietnam,NO,male,0.0,1409.0,High (>1000),0
+Bata,female,loafer,1121.0,34.0,1.0,0,India,NO,female,0.0,1121.0,High (>1000),1
+Woodland,male,sneaker,2365.0,38.0,3.9,0,India,NO,male,0.0,2365.0,High (>1000),1
+ASIAN,male,sneaker,699.0,53.0,3.7,0,India,NO,male,0.0,699.0,Mid (500–1000),0
+Puma,unisex,slipper,919.0,54.0,5.0,0,India,NO,unisex,0.0,919.0,Mid (500–1000),0
+Sparx,male,sandal,664.0,30.0,3.9,0,India,NO,male,0.0,664.0,Mid (500–1000),1
+Bata,female,slipper,408.0,32.0,4.0,0,India,NO,female,0.0,408.0,Low (<500),1
+FILA,male,slipper,383.0,80.0,3.9,0,India,NO,male,0.0,383.0,Low (<500),0
+Puma,female,sneaker,2829.0,37.0,3.9,0,India,NO,female,0.0,2829.0,High (>1000),1
+Bata,female,slipper,2124.0,15.0,4.1,0,India,NO,female,0.0,2124.0,High (>1000),1
+Neoz,male,sandal,999.0,55.0,4.0,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+DRUNKEN,female,slipper,449.0,62.0,3.3,0,China,NO,female,0.0,449.0,Low (<500),0
+AADI,male,slipper,471.0,76.0,3.1,0,India,NO,male,0.0,471.0,Low (<500),0
+FAUSTO,male,shoe,999.0,60.0,3.5,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+Elle,female,sandal,1338.0,50.0,3.2,0,India,NO,female,0.0,1338.0,High (>1000),0
+Bata,male,slipper,340.0,32.0,3.9,0,India,NO,male,0.0,340.0,Low (<500),1
+Bata,male,shoe,879.0,12.0,3.7,0,India,NO,male,0.0,879.0,Mid (500–1000),1
+Bata,female,shoe,349.0,13.0,4.3,0,India,NO,female,0.0,349.0,Low (<500),1
+Woodland,male,slipper,1860.0,33.0,3.1,0,India,NO,male,0.0,1860.0,High (>1000),1
+BATA,female,slipper,996.0,34.0,3.6,0,India,NO,female,0.0,996.0,Mid (500–1000),1
+Disney,female,shoe,298.0,40.0,3.7,0,India,NO,female,0.0,298.0,Low (<500),1
+SPARX,male,sandal,664.0,30.0,4.0,0,India,NO,male,0.0,664.0,Mid (500–1000),1
+Metro,male,loafer,1919.0,45.0,3.6,0,India,NO,male,0.0,1919.0,High (>1000),1
+Mochi,female,slipper,929.0,45.0,2.9,0,India,NO,female,0.0,929.0,Mid (500–1000),1
+Lancer,male,sandal,674.0,44.0,3.8,0,India,NO,male,0.0,674.0,Mid (500–1000),0
+FAUSTO,male,sandal,989.0,67.0,3.5,0,India,NO,male,0.0,989.0,Mid (500–1000),0
+Woodland,male,sandal,843.0,35.0,3.8,0,India,NO,male,0.0,843.0,Mid (500–1000),1
+AADI,male,sandal,619.0,69.0,5.0,0,India,NO,male,0.0,619.0,Mid (500–1000),0
+HEALTH,female,slipper,769.0,23.0,3.8,0,India,NO,female,0.0,769.0,Mid (500–1000),1
+TRASE,female,flip-flop,699.0,42.0,3.9,0,India,NO,female,0.0,699.0,Mid (500–1000),1
+TRASE,female,heel,879.0,67.0,4.5,0,India,NO,female,0.0,879.0,Mid (500–1000),0
+tresmode,female,sandal,2000.0,47.0,4.7,0,India,NO,female,0.0,2000.0,High (>1000),0
+Campus,male,shoe,899.0,31.0,3.9,0,India,NO,male,0.0,899.0,Mid (500–1000),1
+SPARX,male,sandal,756.0,11.0,3.7,0,India,NO,male,0.0,756.0,Mid (500–1000),1
+Mochi,male,sandal,1320.0,47.0,3.6,0,India,NO,male,0.0,1320.0,High (>1000),0
+CASSIEY,female,sandal,289.0,42.0,4.1,0,India,NO,female,0.0,289.0,Low (<500),0
+HEALTH,female,slipper,745.0,25.0,3.5,0,India,NO,female,0.0,745.0,Mid (500–1000),1
+Smart,female,heel,648.0,50.0,4.0,0,India,NO,female,0.0,648.0,Mid (500–1000),0
+STEPIZIA,female,sandal,649.0,35.0,3.6,0,India,NO,female,0.0,649.0,Mid (500–1000),1
+TRASE,female,slipper,699.0,53.0,3.6,0,India,NO,female,0.0,699.0,Mid (500–1000),0
+DRUNKEN,female,slipper,650.0,59.0,3.9,0,China,NO,female,0.0,650.0,Mid (500–1000),0
+DRUNKEN,female,slipper,1122.0,74.0,3.8,0,China,NO,female,0.0,1122.0,High (>1000),0
+FAUSTO,male,loafer,1234.0,59.0,3.9,0,India,NO,male,0.0,1234.0,High (>1000),0
+FAUSTO,female,sandal,764.0,69.0,4.0,0,India,NO,female,0.0,764.0,Mid (500–1000),0
+BKRT,female,sandal,489.0,51.0,4.1,0,India,NO,female,0.0,489.0,Low (<500),0
+SVAAR,male,slipper,499.0,50.0,4.0,0,India,NO,male,0.0,499.0,Low (<500),0
+BELLA,female,sandal,779.0,59.0,3.8,0,India,NO,female,0.0,779.0,Mid (500–1000),0
+FAUSTO,male,shoe,999.0,67.0,3.8,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+Power,female,sandal,719.0,10.0,4.1,0,India,NO,female,0.0,719.0,Mid (500–1000),1
+Skechers,male,slipper,1124.0,25.0,3.3,0,China,NO,male,0.0,1124.0,High (>1000),1
+Bubblegummers,female,slipper,388.0,22.0,3.7,0,India,NO,female,0.0,388.0,Low (<500),1
+Shoetopia,female,shoe,499.0,50.0,3.6,0,India,NO,female,0.0,499.0,Low (<500),0
+Yash,female,shoe,749.0,25.0,3.6,0,India,NO,female,0.0,749.0,Mid (500–1000),1
+HEIGHTEN,female,sandal,439.0,51.0,3.7,0,India,NO,female,0.0,439.0,Low (<500),0
+V-HEEL,female,sandal,849.0,55.0,4.4,0,India,NO,female,0.0,849.0,Mid (500–1000),0
+Doctor Extra Soft,female,shoe,499.0,72.0,3.9,0,India,NO,female,0.0,499.0,Low (<500),0
+Richmen,female,slipper,399.0,64.0,4.5,0,India,NO,female,0.0,399.0,Low (<500),0
+AROOM,female,sandal,649.0,62.0,5.0,0,India,NO,female,0.0,649.0,Mid (500–1000),0
+HD,female,slipper,349.0,50.0,3.8,0,India,NO,female,0.0,349.0,Low (<500),0
+Luxyfeel,female,sandal,499.0,50.0,3.7,0,India,NO,female,0.0,499.0,Low (<500),0
+Doctor Extra Soft,female,slipper,798.0,71.0,4.5,0,India,NO,female,0.0,798.0,Mid (500–1000),0
+FAUSTO,male,shoe,1259.0,64.0,4.5,0,India,NO,male,0.0,1259.0,High (>1000),0
+FAUSTO,male,shoe,1119.0,63.0,4.7,0,India,NO,male,0.0,1119.0,High (>1000),0
+DRUNKEN,female,slipper,734.0,63.0,4.6,0,China,NO,female,0.0,734.0,Mid (500–1000),0
+Mochi,female,heel,1369.0,45.0,5.0,0,India,NO,female,0.0,1369.0,High (>1000),0
+Wolvesden,female,flip-flop,399.0,60.0,3.2,0,India,NO,female,0.0,399.0,Low (<500),0
+BERSACHE,male,shoe,645.0,84.0,3.2,0,India,NO,male,0.0,645.0,Mid (500–1000),0
+Shoetopia,female,shoe,599.0,70.0,3.7,0,India,NO,female,0.0,599.0,Mid (500–1000),0
+Puma,female,slipper,1194.0,48.0,3.9,0,India,NO,female,0.0,1194.0,High (>1000),0
+DR Plus,male,sandal,799.0,16.0,3.6,0,India,NO,male,0.0,799.0,Mid (500–1000),1
+V-HEEL,female,sandal,1124.0,55.0,4.4,0,India,NO,female,0.0,1124.0,High (>1000),0
+doubleu,female,slipper,1299.0,13.0,4.0,0,India,NO,female,0.0,1299.0,High (>1000),1
+STEPIZIA,female,heel,649.0,35.0,2.8,0,India,NO,female,0.0,649.0,Mid (500–1000),1
+DRUNKEN,female,slipper,515.0,53.0,3.6,0,China,NO,female,0.0,515.0,Mid (500–1000),0
+VIL,unisex,sandal,499.0,50.0,4.0,0,India,NO,unisex,0.0,499.0,Low (<500),0
+ORTHO JOY,female,slipper,899.0,64.0,4.2,0,India,NO,female,0.0,899.0,Mid (500–1000),0
+Shoetopia,female,shoe,499.0,75.0,4.0,0,India,NO,female,0.0,499.0,Low (<500),0
+DRUNKEN,female,slipper,449.0,79.0,3.9,0,China,NO,female,0.0,449.0,Low (<500),0
+DRUNKEN,female,slipper,679.0,57.0,3.9,0,China,NO,female,0.0,679.0,Mid (500–1000),0
+HEALTH,male,sandal,645.0,64.0,3.6,0,India,NO,male,0.0,645.0,Mid (500–1000),0
+Bata,male,slipper,536.0,28.0,3.5,0,India,NO,male,0.0,536.0,Mid (500–1000),1
+Power,male,slipper,349.0,30.0,4.2,0,India,NO,male,0.0,349.0,Low (<500),1
+WALKAROO,male,sandal,227.0,1.0,3.3,0,India,NO,male,0.0,227.0,Low (<500),1
+Centrino,male,shoe,579.0,74.0,3.6,0,India,NO,male,0.0,579.0,Mid (500–1000),0
+Woodland,male,slipper,1658.0,41.0,3.6,0,India,NO,male,0.0,1658.0,High (>1000),1
+ORTHO JOY,female,slipper,850.0,66.0,3.8,0,India,NO,female,0.0,850.0,Mid (500–1000),0
+HEALTH,female,slipper,699.0,30.0,4.0,0,India,NO,female,0.0,699.0,Mid (500–1000),1
+Liberty,male,shoe,478.0,60.0,3.7,0,India,NO,male,0.0,478.0,Low (<500),0
+Lancer,male,slipper,499.0,58.0,3.4,0,India,NO,male,0.0,499.0,Low (<500),0
+LANCER,male,shoe,629.0,52.0,4.1,0,India,NO,male,0.0,629.0,Mid (500–1000),0
+SPARX,male,sandal,734.0,30.0,4.1,0,India,NO,male,0.0,734.0,Mid (500–1000),1
+Sparx,male,sandal,465.0,40.0,3.5,0,India,NO,male,0.0,465.0,Low (<500),1
+Puma,female,shoe,2559.0,43.0,3.7,0,India,NO,female,0.0,2559.0,High (>1000),1
+Sparx,male,slipper,299.0,20.0,4.1,0,India,NO,male,0.0,299.0,Low (<500),1
+Woodland,male,sandal,2065.0,31.0,3.9,200,India,NO,male,413000.0,2065.0,High (>1000),1
+ASIAN,male,shoe,749.0,25.0,3.8,0,India,NO,male,0.0,749.0,Mid (500–1000),1
+Sparx,male,sandal,735.0,26.0,3.6,0,India,NO,male,0.0,735.0,Mid (500–1000),1
+TRASE,female,flip-flop,699.0,56.0,3.9,0,India,NO,female,0.0,699.0,Mid (500–1000),0
+Doctor Extra Soft,female,sandal,598.0,67.0,4.6,0,India,YES,female,0.0,598.0,Mid (500–1000),0
+ANNTS,female,sandal,549.0,58.0,4.0,0,India,NO,female,0.0,549.0,Mid (500–1000),0
+Bata,female,sandal,1731.0,13.0,3.5,0,India,NO,female,0.0,1731.0,High (>1000),1
+Neeman,male,shoe,1715.0,51.0,3.9,0,India,NO,male,0.0,1715.0,High (>1000),0
+Bata,female,sandal,980.0,25.0,4.1,50,India,NO,female,49000.0,980.0,Mid (500–1000),1
+Bata,male,sandal,560.0,67.0,3.3,0,India,NO,male,0.0,560.0,Mid (500–1000),0
+DRUNKEN,female,slipper,709.0,74.0,4.0,0,China,NO,female,0.0,709.0,Mid (500–1000),0
+Liberty,unisex,shoe,640.0,68.0,4.5,0,India,NO,unisex,0.0,640.0,Mid (500–1000),0
+Puma,unisex,sneaker,2799.0,65.0,4.3,0,China,NO,unisex,0.0,2799.0,High (>1000),0
+Bata,male,loafer,859.0,14.0,3.5,50,India,NO,male,42950.0,859.0,Mid (500–1000),1
+Bata,unisex,shoe,473.0,14.0,3.5,0,India,NO,unisex,0.0,473.0,Low (<500),1
+San Frissco,male,loafer,1574.0,68.0,5.0,0,India,NO,male,0.0,1574.0,High (>1000),0
+SPARX,male,sandal,625.0,26.0,4.1,0,India,NO,male,0.0,625.0,Mid (500–1000),1
+DRUNKEN,female,slipper,824.0,48.0,3.9,0,China,NO,female,0.0,824.0,Mid (500–1000),0
+Woodland,male,sandal,841.0,35.0,3.4,0,India,NO,male,0.0,841.0,Mid (500–1000),1
+Ajanta,male,sandal,489.0,59.0,4.3,0,India,NO,male,0.0,489.0,Low (<500),0
+Doctor Extra Soft,female,sandal,598.0,82.0,4.2,50,India,YES,female,29900.0,598.0,Mid (500–1000),0
+Shoe,male,shoe,839.0,16.0,1.0,0,India,NO,male,0.0,839.0,Mid (500–1000),1
+Red Tape,male,shoe,1859.0,70.0,3.7,0,India,NO,male,0.0,1859.0,High (>1000),0
+ASIAN,male,sneaker,624.0,38.0,3.6,0,India,NO,male,0.0,624.0,Mid (500–1000),1
+ASE,male,shoe,869.0,61.0,3.8,0,India,NO,male,0.0,869.0,Mid (500–1000),0
+Doctor Extra Soft,female,sandal,699.0,30.0,4.1,0,India,YES,female,0.0,699.0,Mid (500–1000),1
+Red Tape,male,shoe,1699.0,15.0,2.4,0,India,NO,male,0.0,1699.0,High (>1000),1
+HOOH,unisex,sneaker,499.0,50.0,3.1,0,India,NO,unisex,0.0,499.0,Low (<500),0
+TOR,male,shoe,899.0,63.0,3.4,0,India,NO,male,0.0,899.0,Mid (500–1000),0
+ASIAN,male,shoe,1599.0,45.0,4.0,0,India,NO,male,0.0,1599.0,High (>1000),0
+Aircum,male,shoe,599.0,80.0,2.8,0,India,YES,male,0.0,599.0,Mid (500–1000),0
+OFF LIMITS,male,shoe,1599.0,63.0,3.6,0,India,NO,male,0.0,1599.0,High (>1000),0
+FAUSTO,male,slipper,1274.0,68.0,3.9,0,India,NO,male,0.0,1274.0,High (>1000),0
+Woodland,male,sandal,2048.0,32.0,3.8,0,India,NO,male,0.0,2048.0,High (>1000),1
+XYMBOLIC,male,shoe,559.0,67.0,3.3,0,India,NO,male,0.0,559.0,Mid (500–1000),0
+New,unisex,shoe,7300.0,34.0,3.7,0,China,NO,unisex,0.0,7300.0,High (>1000),2
+ASIAN,male,shoe,829.0,45.0,3.6,0,India,NO,male,0.0,829.0,Mid (500–1000),0
+Bata,female,heel,829.0,36.0,3.9,0,India,NO,female,0.0,829.0,Mid (500–1000),1
+BATA,female,heel,925.0,38.0,3.9,50,India,NO,female,46250.0,925.0,Mid (500–1000),1
+Marc,female,heel,1482.0,45.0,5.0,0,India,NO,female,0.0,1482.0,High (>1000),0
+OFF LIMITS,female,shoe,1499.0,59.0,3.6,0,India,NO,female,0.0,1499.0,High (>1000),0
+SPARX,male,shoe,864.0,49.0,3.8,0,India,NO,male,0.0,864.0,Mid (500–1000),0
+Lee Cooper,male,boot,1650.0,50.0,3.5,0,India,NO,male,0.0,1650.0,High (>1000),0
+Eego,male,shoe,1899.0,53.0,3.3,0,India,NO,male,0.0,1899.0,High (>1000),0
+Puma,unisex,sneaker,2799.0,65.0,3.9,0,India,NO,unisex,0.0,2799.0,High (>1000),0
+ASICS,male,sneaker,1796.0,64.0,3.9,0,Vietnam,NO,male,0.0,1796.0,High (>1000),0
+Puma,male,sneaker,1349.0,70.0,3.4,0,India,NO,male,0.0,1349.0,High (>1000),0
+Zixer,male,boot,949.0,68.0,1.8,0,India,NO,male,0.0,949.0,Mid (500–1000),0
+WELL,female,boot,449.0,44.0,3.8,0,India,NO,female,0.0,449.0,Low (<500),0
+Power,male,shoe,1193.0,40.0,3.4,0,India,NO,male,0.0,1193.0,High (>1000),1
+White,male,sandal,664.0,67.0,3.7,0,India,NO,male,0.0,664.0,Mid (500–1000),0
+Campus,male,sneaker,999.0,62.0,3.9,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+Woodland,male,sneaker,2118.0,29.0,4.2,0,India,NO,male,0.0,2118.0,High (>1000),1
+Woodland,male,shoe,1642.0,45.0,3.6,0,India,NO,male,0.0,1642.0,High (>1000),1
+Bata,male,sneaker,1699.0,15.0,3.1,0,India,NO,male,0.0,1699.0,High (>1000),1
+Skechers,male,sneaker,4499.0,50.0,3.8,0,Vietnam,NO,male,0.0,4499.0,High (>1000),2
+Campus,male,sneaker,1049.0,30.0,3.6,0,India,NO,male,0.0,1049.0,High (>1000),1
+Amico,male,shoe,599.0,76.0,3.1,0,India,NO,male,0.0,599.0,Mid (500–1000),0
+BATA,female,heel,1033.0,31.0,3.9,0,India,NO,female,0.0,1033.0,High (>1000),1
+Doctor Extra Soft,female,sandal,598.0,79.0,4.2,50,India,YES,female,29900.0,598.0,Mid (500–1000),0
+DFR,female,slipper,389.0,61.0,4.1,0,India,NO,female,0.0,389.0,Low (<500),0
+Plaeto,male,shoe,1399.0,39.0,3.8,0,India,NO,male,0.0,1399.0,High (>1000),1
+Puma,female,shoe,5299.0,47.0,4.7,0,Vietnam,NO,female,0.0,5299.0,High (>1000),2
+Louis Phillippe,male,shoe,3449.0,31.0,4.7,0,India,NO,male,0.0,3449.0,High (>1000),2
+DRUNKEN,female,slipper,411.0,49.0,3.6,0,China,NO,female,0.0,411.0,Low (<500),0
+Doctor Extra Soft,female,heel,664.0,34.0,3.8,50,India,NO,female,33200.0,664.0,Mid (500–1000),1
+Puma,unisex,sneaker,2494.0,48.0,3.8,0,Indonesia,NO,unisex,0.0,2494.0,High (>1000),0
+crocs,unisex,shoe,3585.0,52.0,4.3,0,China,NO,unisex,0.0,3585.0,High (>1000),2
+Hush Puppies,male,sandal,2021.0,49.0,4.1,0,India,NO,male,0.0,2021.0,High (>1000),0
+Woodland,male,sneaker,2728.0,43.0,3.7,0,India,NO,male,0.0,2728.0,High (>1000),1
+Hush Puppies,male,shoe,2700.0,29.0,3.8,0,India,NO,male,0.0,2700.0,High (>1000),1
+Bata,male,shoe,989.0,45.0,3.1,0,India,NO,male,0.0,989.0,Mid (500–1000),1
+Zoom,male,shoe,2298.0,26.0,5.0,0,India,NO,male,0.0,2298.0,High (>1000),1
+BOENJOY,unisex,shoe,699.0,46.0,4.5,0,India,NO,unisex,0.0,699.0,Mid (500–1000),0
+Woodland,male,sneaker,2355.0,34.0,3.9,0,India,NO,male,0.0,2355.0,High (>1000),1
+Puma,unisex,shoe,3149.0,55.0,2.6,0,China,NO,unisex,0.0,3149.0,High (>1000),1
+Woodland,male,loafer,2391.0,32.0,3.4,0,India,NO,male,0.0,2391.0,High (>1000),1
+Puma,unisex,sneaker,3520.0,56.0,4.2,0,China,NO,unisex,0.0,3520.0,High (>1000),2
+Campus,male,shoe,999.0,50.0,3.9,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+Puma,unisex,sneaker,2660.0,62.0,4.8,0,India,NO,unisex,0.0,2660.0,High (>1000),0
+Bata,female,sandal,750.0,50.0,3.0,0,India,NO,female,0.0,750.0,Mid (500–1000),0
+Hygear,male,slipper,399.0,60.0,3.8,50,India,NO,male,19950.0,399.0,Low (<500),0
+Hygear,male,slipper,399.0,60.0,3.9,0,India,NO,male,0.0,399.0,Low (<500),0
+DFR,female,slipper,619.0,59.0,4.2,0,India,NO,female,0.0,619.0,Mid (500–1000),0
+Centrino,female,slipper,789.0,68.0,3.6,0,India,NO,female,0.0,789.0,Mid (500–1000),0
+TRASE,female,sandal,629.0,55.0,3.9,0,India,NO,female,0.0,629.0,Mid (500–1000),0
+Marc,female,sandal,1197.0,40.0,3.8,0,India,NO,female,0.0,1197.0,High (>1000),1
+Puma,unisex,shoe,1998.0,50.0,4.2,0,Vietnam,NO,unisex,0.0,1998.0,High (>1000),0
+Bata,female,sandal,599.0,33.0,4.1,50,India,NO,female,29950.0,599.0,Mid (500–1000),1
+Bacca Bucci,male,heel,1499.0,50.0,4.2,0,India,NO,male,0.0,1499.0,High (>1000),0
+Hush Puppies,male,shoe,2894.0,42.0,2.8,0,India,NO,male,0.0,2894.0,High (>1000),1
+Crocs,unisex,sandal,1639.0,45.0,3.8,0,Indonesia,NO,unisex,0.0,1639.0,High (>1000),0
+XE Looks,female,slipper,819.0,50.0,4.4,0,India,NO,female,0.0,819.0,Mid (500–1000),0
+Centrino,female,slipper,789.0,68.0,3.3,0,India,NO,female,0.0,789.0,Mid (500–1000),0
+Skechers,female,shoe,3239.0,46.0,4.2,0,Vietnam,NO,female,0.0,3239.0,High (>1000),2
+Melbees,female,shoe,559.0,73.0,4.1,0,China,NO,female,0.0,559.0,Mid (500–1000),0
+Woodland,male,loafer,2351.0,29.0,4.1,0,India,NO,male,0.0,2351.0,High (>1000),1
+Puma,male,shoe,1755.0,61.0,3.7,0,India,NO,male,0.0,1755.0,High (>1000),0
+ASICS,male,sneaker,2465.0,65.0,3.7,0,Vietnam,NO,male,0.0,2465.0,High (>1000),0
+FAUSTO,male,sandal,1099.0,15.0,3.3,0,India,NO,male,0.0,1099.0,High (>1000),1
+SPARX,male,shoe,1193.0,35.0,3.8,0,India,NO,male,0.0,1193.0,High (>1000),1
+Campus,male,shoe,1119.0,55.0,3.6,0,India,NO,male,0.0,1119.0,High (>1000),0
+Woodland,male,slipper,2176.0,19.0,3.1,0,India,NO,male,0.0,2176.0,High (>1000),1
+Campus,male,shoe,1399.0,39.0,4.6,0,India,NO,male,0.0,1399.0,High (>1000),0
+Big Player,male,slipper,899.0,61.0,3.8,0,India,NO,male,0.0,899.0,Mid (500–1000),0
+Doctor Extra Soft,female,slipper,379.0,62.0,4.5,0,India,NO,female,0.0,379.0,Low (<500),0
+Hygear,male,slipper,395.0,60.0,3.9,100,India,NO,male,39500.0,395.0,Low (<500),0
+Skechers,male,sneaker,3000.0,48.0,4.0,0,Vietnam,NO,male,0.0,3000.0,High (>1000),0
+Bata,female,sandal,1013.0,22.0,4.1,100,India,NO,female,101300.0,1013.0,High (>1000),1
+JACK,male,slipper,1349.0,10.0,3.4,0,India,NO,male,0.0,1349.0,High (>1000),1
+ILU,female,slipper,489.0,51.0,4.0,0,China,NO,female,0.0,489.0,Low (<500),0
+Hush Puppies,male,shoe,3199.0,20.0,4.2,0,India,NO,male,0.0,3199.0,High (>1000),1
+Tara,male,shoe,995.0,50.0,3.4,0,India,NO,male,0.0,995.0,Mid (500–1000),0
+Feeten,male,shoe,870.0,65.0,5.0,0,India,NO,male,0.0,870.0,Mid (500–1000),0
+HEALTH,female,sandal,899.0,31.0,3.9,0,India,NO,female,0.0,899.0,Mid (500–1000),1
+HEALTH,female,flip-flop,899.0,40.0,5.0,0,India,NO,female,0.0,899.0,Mid (500–1000),0
+KazarMax,male,sandal,899.0,55.0,3.6,0,India,NO,male,0.0,899.0,Mid (500–1000),0
+Centrino,male,sandal,739.0,70.0,3.2,0,India,NO,male,0.0,739.0,Mid (500–1000),0
+Skechers,male,sneaker,4679.0,40.0,3.9,0,Vietnam,NO,male,0.0,4679.0,High (>1000),2
+Doctor Extra Soft,male,shoe,1499.0,75.0,4.4,0,India,NO,male,0.0,1499.0,High (>1000),0
+OFF LIMITS,male,sneaker,1499.0,61.0,2.5,0,India,NO,male,0.0,1499.0,High (>1000),0
+HEALTH,male,slipper,789.0,21.0,3.9,50,India,NO,male,39450.0,789.0,Mid (500–1000),1
+AADI,male,shoe,479.0,76.0,3.7,0,India,NO,male,0.0,479.0,Low (<500),0
+JQR,male,shoe,1353.0,29.0,4.2,0,India,NO,male,0.0,1353.0,High (>1000),1
+PARAGON,male,shoe,589.0,26.0,3.8,0,India,NO,male,0.0,589.0,Mid (500–1000),1
+LOUIS,male,boot,1999.0,50.0,3.7,0,India,NO,male,0.0,1999.0,High (>1000),0
+Woodland,male,sandal,2246.0,55.0,3.6,0,India,NO,male,0.0,2246.0,High (>1000),0
+ASICS,unisex,shoe,6599.0,6.0,4.2,0,India,NO,unisex,0.0,6599.0,High (>1000),2
+Neeman,male,shoe,1919.0,45.0,4.6,0,India,NO,male,0.0,1919.0,High (>1000),0
+Puma,unisex,sneaker,3499.0,61.0,3.8,0,India,NO,unisex,0.0,3499.0,High (>1000),0
+OFF LIMITS,male,shoe,1299.0,70.0,3.5,0,India,NO,male,0.0,1299.0,High (>1000),0
+HEALTH,male,slipper,999.0,38.0,3.5,0,India,NO,male,0.0,999.0,Mid (500–1000),1
+HEALTH,female,slipper,599.0,40.0,3.8,0,India,NO,female,0.0,599.0,Mid (500–1000),1
+DRUNKEN,female,slipper,674.0,69.0,4.3,0,China,NO,female,0.0,674.0,Mid (500–1000),0
+Bata,female,heel,853.0,29.0,4.0,0,India,NO,female,0.0,853.0,Mid (500–1000),1
+Bata,female,heel,675.0,39.0,3.8,50,India,NO,female,33750.0,675.0,Mid (500–1000),1
+Unistar,male,boot,849.0,17.0,3.8,0,India,NO,male,0.0,849.0,Mid (500–1000),1
+FAUSTO,male,shoe,999.0,75.0,3.1,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+Bata,male,slipper,949.0,5.0,3.7,0,India,NO,male,0.0,949.0,Mid (500–1000),1
+CULTSPORT,male,shoe,2148.0,57.0,3.5,0,Vietnam,NO,male,0.0,2148.0,High (>1000),0
+FAUSTO,male,shoe,1274.0,68.0,3.6,0,India,NO,male,0.0,1274.0,High (>1000),0
+Bata,female,heel,680.0,32.0,3.8,0,India,NO,female,0.0,680.0,Mid (500–1000),1
+DFR,male,shoe,619.0,38.0,5.0,0,India,NO,male,0.0,619.0,Mid (500–1000),0
+ORTHO JOY,female,slipper,854.0,43.0,5.0,0,India,NO,female,0.0,854.0,Mid (500–1000),0
+Bata,female,sandal,904.0,15.0,4.1,0,India,NO,female,0.0,904.0,Mid (500–1000),1
+Bata,female,sandal,389.0,22.0,4.0,0,India,NO,female,0.0,389.0,Low (<500),1
+Shoetopia,female,shoe,809.0,73.0,1.0,0,India,NO,female,0.0,809.0,Mid (500–1000),0
+Louis Phillippe,male,shoe,3249.0,35.0,3.1,0,India,NO,male,0.0,3249.0,High (>1000),1
+SPARX,male,sneaker,650.0,7.0,3.8,0,India,NO,male,0.0,650.0,Mid (500–1000),1
+ASIAN,male,shoe,799.0,27.0,3.7,0,India,NO,male,0.0,799.0,Mid (500–1000),1
+Puma,female,sneaker,2099.0,30.0,4.0,0,India,NO,female,0.0,2099.0,High (>1000),1
+AADI,female,slipper,149.0,85.0,3.0,0,India,NO,female,0.0,149.0,Low (<500),0
+Karam,male,shoe,1739.0,35.0,4.7,0,India,NO,male,0.0,1739.0,High (>1000),1
+ASIAN,male,shoe,689.0,47.0,3.6,0,India,YES,male,0.0,689.0,Mid (500–1000),0
+Bata,female,loafer,1936.0,23.0,3.3,0,India,NO,female,0.0,1936.0,High (>1000),1
+Neeman,male,sneaker,2099.0,54.0,3.8,0,India,NO,male,0.0,2099.0,High (>1000),0
+Vector,male,shoe,1720.0,24.0,3.7555556,0,India,NO,male,0.0,1720.0,High (>1000),1
+ASICS,unisex,sandal,1419.0,41.0,3.9,0,India,NO,unisex,0.0,1419.0,High (>1000),1
+Karam,male,shoe,5565.0,23.0,4.4,0,India,NO,male,0.0,5565.0,High (>1000),2
+Puma,male,shoe,2499.0,50.0,4.0,0,India,NO,male,0.0,2499.0,High (>1000),0
+Puma,unisex,sneaker,3709.0,33.0,4.1,0,Vietnam,NO,unisex,0.0,3709.0,High (>1000),2
+Bata,male,loafer,543.0,22.0,3.3,0,India,NO,male,0.0,543.0,Mid (500–1000),1
+FAUSTO,male,loafer,1599.0,68.0,3.9,0,India,NO,male,0.0,1599.0,High (>1000),0
+Campus,male,shoe,1249.0,46.0,3.9,50,India,NO,male,62450.0,1249.0,High (>1000),0
+Bacca Bucci,male,shoe,2199.0,45.0,3.9,0,India,NO,male,0.0,2199.0,High (>1000),0
+Woodland,male,sandal,2306.0,30.0,4.3,0,India,NO,male,0.0,2306.0,High (>1000),1
+Bata,male,shoe,1699.0,29.321428,3.9,0,India,NO,male,0.0,1699.0,High (>1000),1
+Nike,male,shoe,4995.0,14.666667,3.8,0,Vietnam,NO,male,0.0,4995.0,High (>1000),2
+Vector,male,shoe,1838.0,23.0,3.8,0,India,NO,male,0.0,1838.0,High (>1000),1
+Puma,unisex,shoe,2474.0,55.0,4.1,0,Vietnam,NO,unisex,0.0,2474.0,High (>1000),0
+egoss,male,shoe,3320.0,5.0,4.1,0,India,NO,male,0.0,3320.0,High (>1000),1
+Red Tape,male,shoe,2875.0,10.0,3.8,0,India,NO,male,0.0,2875.0,High (>1000),1
+Bata,male,shoe,2180.0,5.0,3.9,0,India,NO,male,0.0,2180.0,High (>1000),1
+Jaripeo,male,shoe,2064.0,41.0,3.3,0,India,NO,male,0.0,2064.0,High (>1000),1
+ATHCO,male,shoe,599.0,76.0,5.0,0,India,NO,male,0.0,599.0,Mid (500–1000),0
+Puma,male,shoe,1649.0,70.0,3.8,0,India,NO,male,0.0,1649.0,High (>1000),0
+Puma,unisex,sneaker,3290.0,53.0,3.7,0,India,NO,unisex,0.0,3290.0,High (>1000),0
+FAUSTO,male,shoe,1359.0,20.0,3.2,0,India,NO,male,0.0,1359.0,High (>1000),1
+San Frissco,male,loafer,1559.0,74.0,5.0,0,India,NO,male,0.0,1559.0,High (>1000),0
+Puma,female,shoe,5028.0,50.0,3.8,0,Vietnam,NO,female,0.0,5028.0,High (>1000),2
+Clarks,male,shoe,5000.0,50.0,3.7,0,China,NO,male,0.0,5000.0,High (>1000),2
+Hush Puppies,male,shoe,2419.0,52.0,4.0,0,India,NO,male,0.0,2419.0,High (>1000),0
+ASIAN,male,shoe,1499.0,47.0,3.9,0,India,NO,male,0.0,1499.0,High (>1000),0
+Puma,unisex,shoe,1264.0,49.0,3.9,0,India,NO,unisex,0.0,1264.0,High (>1000),0
+Clarks,female,sandal,4410.0,51.0,3.9,0,China,NO,female,0.0,4410.0,High (>1000),2
+Hush Puppies,male,loafer,2631.0,42.0,2.9,0,India,NO,male,0.0,2631.0,High (>1000),1
+Woodland,male,sneaker,2606.0,42.0,3.9,0,India,NO,male,0.0,2606.0,High (>1000),1
+ATHCO,male,shoe,749.0,75.0,3.9,0,India,NO,male,0.0,749.0,Mid (500–1000),0
+Campus,male,shoe,1199.0,37.0,3.9,300,India,NO,male,359700.0,1199.0,High (>1000),3
+Hush Puppies,male,shoe,3666.0,39.0,3.8,0,India,NO,male,0.0,3666.0,High (>1000),2
+Mochi,female,boot,2194.0,45.0,4.0,0,India,NO,female,0.0,2194.0,High (>1000),0
+AVANT,male,shoe,699.0,33.0,3.7,0,India,NO,male,0.0,699.0,Mid (500–1000),1
+Clarks,male,shoe,4249.0,29.0,4.0,0,India,NO,male,0.0,4249.0,High (>1000),2
+adidas,male,slipper,1079.0,40.0,3.8,0,India,NO,male,0.0,1079.0,High (>1000),1
+TrueYarn,male,slipper,1399.0,60.0,4.1,0,India,NO,male,0.0,1399.0,High (>1000),0
+Hush Puppies,male,shoe,2026.0,42.0,3.2,0,India,NO,male,0.0,2026.0,High (>1000),1
+Allen Cooper,male,shoe,1291.0,70.0,3.7,0,India,NO,male,0.0,1291.0,High (>1000),0
+Vector,male,shoe,624.0,22.444445,5.0,0,India,NO,male,0.0,624.0,Mid (500–1000),1
+Eego,male,shoe,999.0,50.0,3.5,0,Italy,NO,male,0.0,999.0,Mid (500–1000),0
+LOUIS,male,shoe,1897.0,46.0,4.2,0,India,NO,male,0.0,1897.0,High (>1000),0
+Bata,male,shoe,1439.0,20.0,3.9,0,India,NO,male,0.0,1439.0,High (>1000),1
+FASHION,male,shoe,899.0,50.0,3.2,0,India,NO,male,0.0,899.0,Mid (500–1000),0
+Red Tape,male,loafer,2124.0,15.0,3.4166667,0,India,NO,male,0.0,2124.0,High (>1000),1
+Puma,male,sneaker,2145.0,61.0,3.2,0,India,NO,male,0.0,2145.0,High (>1000),0
+Zoom,male,shoe,2168.0,33.0,4.4,0,India,NO,male,0.0,2168.0,High (>1000),1
+ARAMISH,male,shoe,2099.0,54.0,4.2,0,India,NO,male,0.0,2099.0,High (>1000),0
+Hush Puppies,male,shoe,2096.0,48.0,3.7,0,India,NO,male,0.0,2096.0,High (>1000),0
+Liberty,female,slipper,1699.0,40.333332,3.7,0,India,NO,female,0.0,1699.0,High (>1000),1
+Red Tape,male,sneaker,1040.0,31.0,3.6,0,India,NO,male,0.0,1040.0,High (>1000),1
+Karam,male,shoe,2199.0,45.0,3.6,0,India,NO,male,0.0,2199.0,High (>1000),1
+Campus,male,shoe,1099.0,40.92857,4.0,0,India,NO,male,0.0,1099.0,High (>1000),1
+Cantabil,male,sneaker,1120.0,60.0,3.5,0,India,NO,male,0.0,1120.0,High (>1000),0
+SHOESHINE,male,shoe,899.0,64.0,4.3,0,China,NO,male,0.0,899.0,Mid (500–1000),0
+San Frissco,male,shoe,1528.0,66.0,5.0,0,India,NO,male,0.0,1528.0,High (>1000),0
+Louis Phillippe,male,shoe,3049.0,39.0,3.9,0,India,NO,male,0.0,3049.0,High (>1000),1
+LOUIS,male,boot,2949.0,51.0,4.1,0,India,NO,male,0.0,2949.0,High (>1000),0
+ABROS,male,shoe,1499.0,28.5,4.1,0,India,NO,male,0.0,1499.0,High (>1000),1
+Lee Cooper,male,shoe,2686.0,19.0,3.6,0,India,NO,male,0.0,2686.0,High (>1000),1
+YOHO,male,sneaker,2699.0,36.0,3.9,0,India,NO,male,0.0,2699.0,High (>1000),1
+Mochi,male,shoe,2094.0,40.0,4.2,0,India,NO,male,0.0,2094.0,High (>1000),1
+Skechers,male,slipper,1739.0,42.0,3.9,0,China,NO,male,0.0,1739.0,High (>1000),1
+SG,male,shoe,930.0,7.0,2.8,0,India,NO,male,0.0,930.0,Mid (500–1000),1
+Columbia,male,boot,11999.0,22.0,4.6,0,Vietnam,NO,male,0.0,11999.0,High (>1000),2
+SPARX,male,sneaker,968.0,25.0,3.9,0,India,NO,male,0.0,968.0,Mid (500–1000),1
+Bata,female,slipper,875.0,27.0,3.8,0,India,NO,female,0.0,875.0,Mid (500–1000),1
+OFF LIMITS,male,sneaker,2299.0,73.0,3.3,0,India,NO,male,0.0,2299.0,High (>1000),0
+Woodland,male,sneaker,2596.0,32.0,3.7,0,India,NO,male,0.0,2596.0,High (>1000),1
+GRAH,male,shoe,199.0,50.0,4.2,0,India,NO,male,0.0,199.0,Low (<500),0
+Jaripeo,male,shoe,2519.0,30.0,2.0,0,India,NO,male,0.0,2519.0,High (>1000),1
+SPARX,male,shoe,974.0,37.0,4.0,0,India,NO,male,0.0,974.0,Mid (500–1000),1
+Woodland,male,loafer,2197.0,45.0,3.5,0,India,NO,male,0.0,2197.0,High (>1000),1
+Mallcom,male,boot,3499.0,30.0,3.4,0,India,NO,male,0.0,3499.0,High (>1000),1
+ASIAN,male,shoe,1199.0,53.0,4.2,0,India,NO,male,0.0,1199.0,High (>1000),0
+Puma,male,sneaker,2879.0,52.0,2.9,0,India,NO,male,0.0,2879.0,High (>1000),1
+Vetro,male,shoe,735.0,82.0,4.3,0,India,NO,male,0.0,735.0,Mid (500–1000),0
+ASIAN,male,shoe,1199.0,48.0,3.4,0,India,NO,male,0.0,1199.0,High (>1000),0
+JQR,male,sneaker,999.0,67.0,3.8,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+AVANT,male,shoe,1199.0,40.0,4.0,0,India,NO,male,0.0,1199.0,High (>1000),1
+Dekkin,male,slipper,680.0,32.0,4.1,0,India,NO,male,0.0,680.0,Mid (500–1000),1
+SG,male,shoe,889.0,11.0,2.1,0,India,NO,male,0.0,889.0,Mid (500–1000),1
+ASIAN,male,sneaker,699.0,30.0,3.7263157,0,India,NO,male,0.0,699.0,Mid (500–1000),1
+Legwork,male,loafer,2999.0,67.0,3.6,0,India,NO,male,0.0,2999.0,High (>1000),0
+Shoetopia,female,shoe,599.0,70.0,4.3,0,India,NO,female,0.0,599.0,Mid (500–1000),0
+FootStation,male,sneaker,569.0,43.0,4.4,0,India,NO,male,0.0,569.0,Mid (500–1000),0
+PASSION,female,shoe,539.0,46.0,3.9,0,India,NO,female,0.0,539.0,Mid (500–1000),0
+Woodland,male,slipper,1856.0,26.0,3.8,0,India,NO,male,0.0,1856.0,High (>1000),1
+North,male,shoe,494.0,67.0,5.0,0,India,NO,male,0.0,494.0,Low (<500),0
+DESI,male,loafer,1265.0,68.0,4.2,0,India,NO,male,0.0,1265.0,High (>1000),0
+FAUSTO,male,sneaker,1274.0,64.0,3.2,0,India,NO,male,0.0,1274.0,High (>1000),0
+The Souled Store,male,shoe,299.0,77.0,4.6,0,China,NO,male,0.0,299.0,Low (<500),0
+EVOLTAR,female,heel,565.0,72.0,3.7,0,India,NO,female,0.0,565.0,Mid (500–1000),0
+Power,male,shoe,1332.0,33.0,3.9,0,India,NO,male,0.0,1332.0,High (>1000),1
+WALKAROO,male,sandal,517.0,1.0,3.8,0,India,NO,male,0.0,517.0,Mid (500–1000),1
+Sagar,male,shoe,799.0,60.0,4.5,0,India,NO,male,0.0,799.0,Mid (500–1000),0
+LOUIS,male,shoe,3321.0,53.0,4.0,0,India,NO,male,0.0,3321.0,High (>1000),0
+JACK,male,sneaker,2699.0,55.0,5.0,0,India,NO,male,0.0,2699.0,High (>1000),0
+Skechers,female,sandal,1899.0,50.0,4.3,0,China,NO,female,0.0,1899.0,High (>1000),0
+Coolz,unisex,shoe,298.0,50.0,4.0,0,India,NO,unisex,0.0,298.0,Low (<500),0
+Woodland,male,sneaker,2858.0,33.0,4.4,0,India,NO,male,0.0,2858.0,High (>1000),1
+Woodland,male,sneaker,3039.0,29.0,4.1,0,India,NO,male,0.0,3039.0,High (>1000),1
+Puma,unisex,sneaker,1899.0,37.0,4.1,0,India,NO,unisex,0.0,1899.0,High (>1000),1
+Action,male,shoe,899.0,53.0,3.6,0,India,NO,male,0.0,899.0,Mid (500–1000),0
+Ajanta,male,shoe,499.0,44.0,3.5,0,India,NO,male,0.0,499.0,Low (<500),1
+Puma,male,sneaker,1999.0,56.0,3.6,0,India,NO,male,0.0,1999.0,High (>1000),0
+YOHO,male,boot,2949.0,31.0,5.0,0,India,NO,male,0.0,2949.0,High (>1000),2
+Vector,male,shoe,767.0,14.0,3.6,0,India,NO,male,0.0,767.0,Mid (500–1000),1
+Inflation,male,shoe,1649.0,45.0,4.8,0,India,NO,male,0.0,1649.0,High (>1000),0
+PRO,male,shoe,3499.0,22.0,4.0333333,0,India,NO,male,0.0,3499.0,High (>1000),2
+Clan,male,shoe,6799.0,24.0,4.4,0,India,NO,male,0.0,6799.0,High (>1000),2
+Casual,male,sneaker,599.0,50.0,3.7,0,India,NO,male,0.0,599.0,Mid (500–1000),0
+Nivia,male,shoe,1399.0,39.0,1.0,0,India,NO,male,0.0,1399.0,High (>1000),1
+Columbia,male,shoe,11999.0,22.0,4.5,0,Vietnam,NO,male,0.0,11999.0,High (>1000),2
+Adidas,unisex,shoe,2012.0,44.0,3.8,0,India,NO,unisex,0.0,2012.0,High (>1000),1
+Woodland,male,shoe,1699.0,35.47826,3.5,0,India,NO,male,0.0,1699.0,High (>1000),1
+HUNDRED,male,shoe,1899.0,32.0,4.0,0,India,NO,male,0.0,1899.0,High (>1000),1
+Puma,unisex,sneaker,1719.0,49.92157,3.8,0,India,NO,unisex,0.0,1719.0,High (>1000),0
+WALKAROO,male,shoe,497.0,1.0,4.0,0,India,NO,male,0.0,497.0,Low (<500),1
+Bata,female,sandal,1274.0,25.0,3.8,0,India,NO,female,0.0,1274.0,High (>1000),1
+Bata,female,sandal,600.0,60.0,3.2,0,India,NO,female,0.0,600.0,Mid (500–1000),0
+LOUIS,male,shoe,2561.0,49.0,4.0,0,India,NO,male,0.0,2561.0,High (>1000),0
+Bata,female,sandal,809.0,38.0,4.2,100,India,NO,female,80900.0,809.0,Mid (500–1000),1
+Bata,female,sandal,715.0,28.0,4.0,50,India,NO,female,35750.0,715.0,Mid (500–1000),1
+Metro,female,sandal,2467.0,25.0,3.8222222,0,India,NO,female,0.0,2467.0,High (>1000),1
+Woodland,male,sneaker,2814.0,34.0,3.8,0,India,NO,male,0.0,2814.0,High (>1000),1
+LOUIS,male,shoe,2699.0,46.0,4.0,0,India,NO,male,0.0,2699.0,High (>1000),0
+ARAMISH,male,shoe,1649.0,34.0,3.6,0,India,NO,male,0.0,1649.0,High (>1000),1
+Lee Cooper,male,shoe,2999.0,29.333334,3.7,0,India,NO,male,0.0,2999.0,High (>1000),1
+Puma,male,sneaker,1819.0,55.0,3.9,0,India,NO,male,0.0,1819.0,High (>1000),0
+Heels,female,heel,897.0,64.0,3.9,0,India,NO,female,0.0,897.0,Mid (500–1000),0
+ARAMISH,male,shoe,1699.0,48.0,3.5,0,India,NO,male,0.0,1699.0,High (>1000),0
+Bata,male,shoe,2004.0,28.0,3.8,0,India,NO,male,0.0,2004.0,High (>1000),1
+ABROS,male,shoe,1671.0,12.0,4.5,0,India,NO,male,0.0,1671.0,High (>1000),1
+Liberty,male,shoe,2499.0,40.333332,3.75,0,India,NO,male,0.0,2499.0,High (>1000),1
+Bigboon,male,shoe,1325.0,22.0,3.9,0,India,NO,male,0.0,1325.0,High (>1000),1
+Bata,female,sandal,595.0,26.0,4.3,50,India,NO,female,29750.0,595.0,Mid (500–1000),1
+Bata,female,heel,677.0,38.0,3.8,0,India,NO,female,0.0,677.0,Mid (500–1000),1
+Bata,female,sandal,599.0,40.0,3.9,0,India,NO,female,0.0,599.0,Mid (500–1000),1
+SENCUS,male,shoe,999.0,33.0,3.1,0,India,NO,male,0.0,999.0,Mid (500–1000),1
+SEGA,male,shoe,1930.0,1.0,2.9,0,India,NO,male,0.0,1930.0,High (>1000),1
+Skechers,male,shoe,3599.0,40.0,4.1,0,Vietnam,NO,male,0.0,3599.0,High (>1000),2
+Woodland,male,sneaker,2476.0,33.0,3.8,0,India,NO,male,0.0,2476.0,High (>1000),1
+Bacca Bucci,male,shoe,1499.0,50.0,3.8,0,India,NO,male,0.0,1499.0,High (>1000),0
+Campus,male,shoe,999.0,50.0,3.7,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+FASHION,male,shoe,899.0,74.0,3.5,0,India,NO,male,0.0,899.0,Mid (500–1000),0
+TrueYarn,male,sandal,1499.0,57.0,4.5,0,India,NO,male,0.0,1499.0,High (>1000),0
+Puma,unisex,shoe,4049.0,55.0,3.8,0,China,NO,unisex,0.0,4049.0,High (>1000),2
+Metro,male,sandal,1396.0,60.0,3.0,0,India,NO,male,0.0,1396.0,High (>1000),0
+Van Heausen,male,shoe,2439.0,43.0,3.9,0,India,NO,male,0.0,2439.0,High (>1000),1
+Bata,male,shoe,919.0,8.0,3.8,0,India,NO,male,0.0,919.0,Mid (500–1000),1
+Nike,male,sandal,1994.0,9.0,3.8,0,Vietnam,NO,male,0.0,1994.0,High (>1000),1
+Glemia,male,shoe,1749.0,42.0,5.0,0,India,NO,male,0.0,1749.0,High (>1000),0
+Woodland,male,sandal,1902.0,36.0,3.7,0,India,NO,male,0.0,1902.0,High (>1000),1
+LOUIS,male,shoe,3321.0,53.0,4.2,0,India,NO,male,0.0,3321.0,High (>1000),2
+Liberty,male,loafer,943.0,65.0,3.5,0,India,NO,male,0.0,943.0,Mid (500–1000),0
+Hush Puppies,male,loafer,6399.0,20.0,4.0,0,India,NO,male,0.0,6399.0,High (>1000),2
+Woodland,male,sneaker,1847.0,50.0,4.1,0,India,NO,male,0.0,1847.0,High (>1000),0
+Bata,male,shoe,539.0,73.0,3.9,0,India,NO,male,0.0,539.0,Mid (500–1000),0
+FAUSTO,male,sandal,934.0,69.0,3.9,0,India,NO,male,0.0,934.0,Mid (500–1000),0
+Bata,male,shoe,1379.0,19.0,3.9,0,India,NO,male,0.0,1379.0,High (>1000),1
+Red Tape,male,shoe,2399.0,70.0,3.2,0,India,NO,male,0.0,2399.0,High (>1000),0
+Hush Puppies,male,shoe,1350.0,50.0,3.6,0,India,NO,male,0.0,1350.0,High (>1000),0
+Rising,male,shoe,749.0,63.0,3.9,0,India,NO,male,0.0,749.0,Mid (500–1000),0
+SPARX,male,shoe,1344.0,16.0,1.0,0,India,NO,male,0.0,1344.0,High (>1000),1
+WESTCODE,male,boot,1349.0,66.0,3.9,0,India,NO,male,0.0,1349.0,High (>1000),0
+LOUIS,male,boot,2999.0,50.0,4.1,0,India,NO,male,0.0,2999.0,High (>1000),0
+Zaydn,male,sneaker,1399.0,46.0,2.8,0,India,NO,male,0.0,1399.0,High (>1000),1
+ATHCO,male,sneaker,599.0,65.0,4.3,0,India,NO,male,0.0,599.0,Mid (500–1000),0
+PRO,male,shoe,800.0,11.0,3.9,0,India,NO,male,0.0,800.0,Mid (500–1000),1
+Woodland,male,sneaker,2913.0,40.0,3.0,0,India,NO,male,0.0,2913.0,High (>1000),1
+ASIAN,male,loafer,757.0,42.0,4.0,0,India,NO,male,0.0,757.0,Mid (500–1000),0
+THNXBRO,male,shoe,1496.0,57.0,3.2,0,India,NO,male,0.0,1496.0,High (>1000),0
+Skechers,male,sneaker,2699.0,51.0,3.8,0,Vietnam,NO,male,0.0,2699.0,High (>1000),0
+Bata,female,sandal,981.0,24.0,3.8,0,India,NO,female,0.0,981.0,Mid (500–1000),1
+Doctor Extra Soft,female,slipper,474.0,53.0,4.2,0,India,NO,female,0.0,474.0,Low (<500),0
+Doctor Extra Soft,male,slipper,474.0,53.0,4.2,0,India,NO,male,0.0,474.0,Low (<500),0
+Puma,male,shoe,4200.0,44.0,4.0,0,Vietnam,NO,male,0.0,4200.0,High (>1000),2
+Metro,male,shoe,1644.0,45.0,5.0,0,India,NO,male,0.0,1644.0,High (>1000),0
+Red Tape,male,loafer,3148.0,53.0,3.4166667,0,India,NO,male,0.0,3148.0,High (>1000),0
+TCCO,male,sneaker,299.0,70.0,4.3,4,China,NO,male,1196.0,299.0,Low (<500),0
+YOHO,female,slipper,496.0,29.0,4.0,50,India,YES,female,24800.0,496.0,Low (<500),1
+YOHO,female,slipper,548.0,63.0,4.2,0,India,YES,female,0.0,548.0,Mid (500–1000),0
+Vector,male,shoe,999.0,17.0,3.5,0,India,NO,male,0.0,999.0,Mid (500–1000),1
+SOLETHREADS,male,sneaker,1499.0,50.0,3.7,0,India,NO,male,0.0,1499.0,High (>1000),0
+Liberty,male,shoe,1439.0,10.0,3.8,0,India,NO,male,0.0,1439.0,High (>1000),1
+ADDA,female,slipper,799.0,11.0,4.1,0,Thailand,NO,female,0.0,799.0,Mid (500–1000),1
+ASICS,male,shoe,5999.0,14.0,3.8,0,India,NO,male,0.0,5999.0,High (>1000),2
+Kids,unisex,shoe,399.0,60.0,4.6,0,India,NO,unisex,0.0,399.0,Low (<500),0
+Zaydn,male,sneaker,1499.0,50.0,4.0,0,India,YES,male,0.0,1499.0,High (>1000),0
+Neeman,male,sneaker,2499.0,55.0,3.6,0,India,NO,male,0.0,2499.0,High (>1000),0
+PRATTLE,male,shoe,399.0,56.0,3.4,0,India,NO,male,0.0,399.0,Low (<500),0
+Bacca Bucci,male,shoe,999.0,60.0,3.6,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+Eego,male,shoe,999.0,50.0,5.0,0,India,NO,male,0.0,999.0,Mid (500–1000),0
+SOLETHREADS,male,sneaker,1484.0,55.0,5.0,0,India,NO,male,0.0,1484.0,High (>1000),0
+JQR,male,shoe,947.0,10.0,4.3,0,India,NO,male,0.0,947.0,Mid (500–1000),1
+BRUTON,male,shoe,298.0,77.0,2.6,0,India,NO,male,0.0,298.0,Low (<500),0
+STANPHORD,male,shoe,939.0,61.0,3.8,0,India,NO,male,0.0,939.0,Mid (500–1000),0
+Woodland,male,sneaker,2661.0,38.0,3.5,0,India,NO,male,0.0,2661.0,High (>1000),1
+JQR,male,shoe,1899.0,44.0,4.1,0,India,NO,male,0.0,1899.0,High (>1000),0
+ID,male,shoe,1992.0,50.0,3.6,0,India,NO,male,0.0,1992.0,High (>1000),0
+Bacca Bucci,male,sneaker,1599.0,47.0,2.9,0,India,NO,male,0.0,1599.0,High (>1000),1
+Allen Cooper,male,shoe,1932.0,26.0,3.9,0,India,NO,male,0.0,1932.0,High (>1000),1
+CASSIEY,male,slipper,399.0,20.0,3.95,0,India,NO,male,0.0,399.0,Low (<500),1
+CLYMB,male,sneaker,599.0,60.0,2.8,0,India,NO,male,0.0,599.0,Mid (500–1000),0
+egoss,male,loafer,3419.0,5.0,3.2,0,India,NO,male,0.0,3419.0,High (>1000),1
+ASIAN,male,shoe,1118.0,49.0,3.4,0,India,NO,male,0.0,1118.0,High (>1000),0
+ASIAN,male,shoe,1429.0,50.0,3.9,0,India,NO,male,0.0,1429.0,High (>1000),0
+Karam,male,shoe,4118.0,23.0,3.2,0,India,NO,male,0.0,4118.0,High (>1000),2
+Symbol,male,shoe,2699.0,43.0,3.6,0,India,NO,male,0.0,2699.0,High (>1000),1
+FORSSIL,male,loafer,575.0,42.0,3.4,0,India,NO,male,0.0,575.0,Mid (500–1000),1
+SIR,male,loafer,1115.0,72.0,4.2,0,India,NO,male,0.0,1115.0,High (>1000),0
+Nike,unisex,sneaker,9674.0,26.0,4.0,0,Vietnam,NO,unisex,0.0,9674.0,High (>1000),2
+REETIK,male,boot,399.0,50.0,3.5,0,India,NO,male,0.0,399.0,Low (<500),0
+ADDA,female,slipper,729.0,11.0,3.8,0,Thailand,NO,female,0.0,729.0,Mid (500–1000),1
+BERSACHE,male,sneaker,799.0,60.0,3.3,0,India,NO,male,0.0,799.0,Mid (500–1000),0
+Puma,unisex,sneaker,4799.0,52.0,3.8,0,India,NO,unisex,0.0,4799.0,High (>1000),2
+Columbus,male,shoe,1749.0,65.0,3.7,0,India,NO,male,0.0,1749.0,High (>1000),0
+Bata,male,loafer,2867.0,43.0,3.8,0,India,NO,male,0.0,2867.0,High (>1000),1
+ASIAN,male,shoe,1409.0,51.0,3.6,0,India,NO,male,0.0,1409.0,High (>1000),0
+Neeman,female,slipper,479.0,68.0,4.0,0,India,NO,female,0.0,479.0,Low (<500),0
+Bourge,male,shoe,819.0,45.0,4.0,0,India,NO,male,0.0,819.0,Mid (500–1000),0
+Nivia,female,heel,1528.0,39.0,3.9,0,India,NO,female,0.0,1528.0,High (>1000),1
+BRUTON,male,shoe,498.0,80.0,3.1,0,India,NO,male,0.0,498.0,Low (<500),0
+Dr.Ortho,male,shoe,2099.0,58.0,4.3,0,India,NO,male,0.0,2099.0,High (>1000),0
+Puma,unisex,sneaker,4300.0,57.0,4.0,0,Vietnam,NO,unisex,0.0,4300.0,High (>1000),2
+Woodland,male,slipper,1446.0,37.0,3.0,0,India,NO,male,0.0,1446.0,High (>1000),1
+Woodland,male,flip-flop,433.0,27.0,3.6,0,India,NO,male,0.0,433.0,Low (<500),1
+PRO,male,shoe,798.0,67.0,3.2,0,India,NO,male,0.0,798.0,Mid (500–1000),0
+Vector,male,shoe,849.0,26.0,4.0,50,India,NO,male,42450.0,849.0,Mid (500–1000),1
+Puma,unisex,sneaker,4645.0,54.0,5.0,0,China,NO,unisex,0.0,4645.0,High (>1000),2
+Skechers,male,slipper,1998.0,44.6875,4.0266666,0,India,NO,male,0.0,1998.0,High (>1000),0
+Liberty,male,shoe,399.0,40.333332,3.8,0,India,NO,male,0.0,399.0,Low (<500),1
+Woodland,male,shoe,2397.0,40.0,3.8,0,India,NO,male,0.0,2397.0,High (>1000),1
+Puma,unisex,sneaker,2324.0,42.0,3.9117646,0,China,NO,unisex,0.0,2324.0,High (>1000),1
+OZJI,male,shoe,749.0,75.0,2.7,0,India,NO,male,0.0,749.0,Mid (500–1000),0
+Zoom,male,shoe,2019.0,41.0,4.3,0,India,NO,male,0.0,2019.0,High (>1000),1
+KARAM,male,shoe,2329.0,42.0,3.8,0,India,NO,male,0.0,2329.0,High (>1000),1
+Liberty,male,shoe,1979.0,10.0,3.6,0,India,NO,male,0.0,1979.0,High (>1000),1
+Skechers,male,shoe,3149.0,55.0,4.0266666,0,Vietnam,NO,male,0.0,3149.0,High (>1000),0
+Columbus,male,shoe,1499.0,63.0,4.3,0,India,NO,male,0.0,1499.0,High (>1000),0
+BXXY,male,shoe,1110.0,63.0,3.4,0,India,NO,male,0.0,1110.0,High (>1000),0
+Woodland,male,slipper,1482.0,45.0,3.5,0,India,NO,male,0.0,1482.0,High (>1000),1
+Puma,male,shoe,2579.0,40.0,4.4,0,India,NO,male,0.0,2579.0,High (>1000),1
+Vector,male,shoe,1129.0,25.0,2.8,0,India,NO,male,0.0,1129.0,High (>1000),1
+Vector,male,shoe,1249.0,26.0,3.6,0,India,NO,male,0.0,1249.0,High (>1000),1
+PRO,unisex,shoe,948.0,61.0,5.0,0,India,NO,unisex,0.0,948.0,Mid (500–1000),0
+Sassyvilla,female,slipper,1858.0,26.0,4.0,0,India,NO,female,0.0,1858.0,High (>1000),1
+DSC,male,shoe,929.0,3.0,3.9,0,India,NO,male,0.0,929.0,Mid (500–1000),1
+Centrino,male,loafer,559.0,71.0,3.3,0,India,NO,male,0.0,559.0,Mid (500–1000),0
+SHOESHINE,male,shoe,279.0,54.0,4.2,0,China,NO,male,0.0,279.0,Low (<500),0
+Prokick,male,shoe,999.0,23.0,5.0,0,India,NO,male,0.0,999.0,Mid (500–1000),1
+SIR,male,loafer,1115.0,72.0,3.1,0,India,NO,male,0.0,1115.0,High (>1000),0
+Vector,male,shoe,1528.0,22.444445,3.7,0,India,NO,male,0.0,1528.0,High (>1000),1
+Woodland,male,slipper,491.0,29.0,3.6826086,0,India,NO,male,0.0,491.0,Low (<500),1
+Woodland,male,sandal,802.0,33.0,3.5,0,India,NO,male,0.0,802.0,Mid (500–1000),1
+Liberty,male,shoe,499.0,40.333332,3.6,0,India,NO,male,0.0,499.0,Low (<500),1
+Nike,male,shoe,13995.0,14.666667,3.98,0,Vietnam,NO,male,0.0,13995.0,High (>1000),2
+Star,male,boot,329.0,67.0,2.0,0,India,NO,male,0.0,329.0,Low (<500),0
+HEALTH,male,shoe,1799.0,40.0,5.0,0,India,NO,male,0.0,1799.0,High (>1000),0
+Karam,male,shoe,5565.0,23.0,4.7,0,India,NO,male,0.0,5565.0,High (>1000),2
+Bata,male,loafer,510.0,27.0,3.3,0,India,NO,male,0.0,510.0,Mid (500–1000),1
+ANDUNE,male,shoe,2499.0,11.0,3.5,0,China,NO,male,0.0,2499.0,High (>1000),1
